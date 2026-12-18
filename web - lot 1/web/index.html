@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>Brigade Hudson</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 fill=%27%2317233A%27/><rect x=%278%27 y=%278%27 width=%2716%27 height=%2716%27 fill=%27%23F0BE0A%27/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports": {"three": "./lib/three.module.js"}}</script>
+</head>
+<body translate="no">
+<canvas id="vue"></canvas>
+<div id="grain"></div>
+<div id="bande-haut" class="bande"></div><div id="bande-bas" class="bande"></div>
+<div id="etiquettes"></div>
+<div id="hud" hidden>
+  <div id="etat"><b id="heure"></b><span id="lieu"></span><p id="objectif"></p></div>
+  <div id="sante"><span>Santé</span><i><b></b></i></div>
+  <div id="pistes"></div>
+  <div id="invite" hidden></div>
+  <div id="ennemi" hidden><span></span><i><b></b></i></div>
+  <div id="touches"></div>
+</div>
+<div id="sous-titre" hidden><b></b><p></p></div>
+<div id="avis"></div>
+<div id="dialogue" hidden></div>
+<div id="panneau" hidden></div>
+<div id="carton" hidden></div>
+<div id="noir"></div>
+<main id="accueil"></main>
+<script type="module" src="js/principal.js"></script>
+</body>
+</html>
