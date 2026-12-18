@@ -1,0 +1,20 @@
+"""Les personnages du jeu."""
+CAU,AFR,ASI={'caucasian':1},{'african':1},{'asian':1}
+T=lambda **k:k
+P={
+'inspecteur':T(genre='male',age=40,muscle=.25,taille=.15,ethnie=CAU,peau='#c79a7f',barbe=.35,yeux='#4b5b63',cheveux=T(style='raie',c='#2b2019',ep=.17),tenue=T(haut='manteau',c='#3a3d44',chemise='#c9ced2',cravate='#3d2327',cb='#23262d',v=3.2,long=-3.0),
+   traits={'head/head-square':.35,'nose/nose-hump-incr':.3,'chin/chin-prominent-incr':.25}),
+'inspectrice':T(genre='female',age=36,muscle=.1,taille=.1,ethnie={'caucasian':.55,'african':.45},peau='#b07f5f',levres='#8e4a42',yeux='#3a2a1e',cheveux=T(style='chignon',c='#1b1411',ep=.12),tenue=T(haut='manteau',c='#5b4a3a',chemise='#e1ddd4',cb='#23242a',v=3.4,long=-2.6),
+   traits={'head/head-oval':.4,'cheek/l-cheek-bones-incr':.4,'cheek/r-cheek-bones-incr':.4}),
+'homme_a':T(genre='male',age=58,poids=.45,ethnie=CAU,peau='#cf9f86',yeux='#5a6a72',lunettes='#2a1d14',cheveux=T(style='court',c='#6a6560',recul=.16,gris=.6,ep=.13),tenue=T(haut='costume',c='#4a4038',chemise='#d7d2c4',cravate='#5c2a2a',cb='#40372f',v=3.4),traits={'head/head-round':.5,'nose/nose-volume-incr':.6,'head/head-fat-incr':.4}),
+'homme_b':T(genre='male',age=31,taille=.35,muscle=.1,ethnie=ASI,peau='#cfa27f',yeux='#241710',cheveux=T(style='raie',c='#120f10',ep=.2),tenue=T(haut='chemise',c='#8fa0b0',cravate='#22304a',cb='#33363d',bretelles=1),traits={'head/head-triangular':.3,'cheek/l-cheek-bones-incr':.3,'cheek/r-cheek-bones-incr':.3}),
+'homme_c':T(genre='male',age=45,muscle=.6,poids=.15,taille=.4,ethnie=AFR,peau='#6f4a35',levres='#6a3f36',barbe=.8,yeux='#20140d',cheveux=T(style='chauve',c='#15110f'),tenue=T(haut='blouson',c='#3b2a20',chemise='#57595c',cb='#39465a',jean=1,v=4.6,chaussures='#4a3524'),traits={'head/head-rectangular':.4,'chin/chin-width-incr':.4}),
+'homme_d':T(genre='male',age=66,muscle=-.4,poids=-.5,ethnie=CAU,peau='#d1a791',yeux='#6d7f88',cheveux=T(style='arriere',c='#8d8a86',recul=.12,gris=.9,ep=.12),tenue=T(haut='pull',c='#5d6650',cb='#55493c'),traits={'head/head-diamond':.4,'nose/nose-hump-incr':.7,'nose/nose-point-down':.4}),
+'femme_a':T(genre='female',age=29,ethnie=CAU,peau='#d8ab93',levres='#a04a48',yeux='#4d6a55',cheveux=T(style='carre',c='#5b2d1c',ep=.17),tenue=T(haut='tailleur',c='#37424f',chemise='#e4e0da',bas='jupe',cb='#37424f',v=3.6),traits={'head/head-oval':.5,'nose/nose-point-up':.3}),
+'femme_b':T(genre='female',age=60,poids=.3,ethnie=CAU,peau='#d0a48f',levres='#93504b',yeux='#51626d',lunettes='#5a2c25',cheveux=T(style='carre',c='#97928c',gris=.8,ep=.2),tenue=T(haut='pull',c='#6d3f45',bas='jupe',cb='#3d3a3c',ourlet=-3.6),traits={'head/head-square':.2,'head/head-fat-incr':.3}),
+'femme_c':T(genre='female',age=42,muscle=.2,taille=.2,ethnie=AFR,peau='#7d543c',levres='#7c3f3a',yeux='#22150e',cheveux=T(style='boucle',c='#18120f',ep=.34),tenue=T(haut='costume',c='#6b5f4e',chemise='#2f3236',cb='#5f5446',v=3.6),traits={'head/head-oval':.3,'cheek/l-cheek-bones-incr':.5,'cheek/r-cheek-bones-incr':.5}),
+'femme_d':T(genre='female',age=35,poids=-.2,ethnie=ASI,peau='#d6ac8c',levres='#93443f',yeux='#1f140e',cheveux=T(style='long',c='#131012',ep=.15),tenue=T(haut='blouson',c='#23262b',chemise='#8d3b36',cb='#2f3d52',jean=1,v=3.9),traits={'head/head-oval':.3}),
+'policier':T(genre='male',age=34,muscle=.3,taille=.2,ethnie={'caucasian':.7,'african':.3},peau='#b98a6b',yeux='#3c2a1d',casquette=1,plaque=1,cheveux=T(style='court',c='#1d1612',ep=.07),tenue=T(haut='uniforme',c='#27334f',cravate=None,cb='#1a2338'),traits={'head/head-square':.4}),
+'capitaine':T(genre='female',age=54,poids=.15,ethnie={'caucasian':.8,'african':.2},peau='#b8876a',levres='#8a4640',yeux='#2c1d14',cheveux=T(style='court',c='#4a4340',gris=.55,ep=.24),tenue=T(haut='tailleur',c='#22283a',chemise='#cfd3d6',cb='#22283a',v=4.0),traits={'head/head-square':.35}),
+'agresseur':T(genre='male',age=33,muscle=.5,taille=.2,ethnie=CAU,peau='#b98d75',yeux='#33312e',gants=1,cheveux=T(style='cagoule',c='#111111'),tenue=T(haut='capuche',c='#24262a',cb='#2a2c30',chaussures='#101113')),
+}
